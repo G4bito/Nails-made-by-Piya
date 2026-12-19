@@ -1,0 +1,362 @@
+[
+  {
+    "id": "original-01",
+    "full": "/originals/original-01.webp",
+    "thumb": "/originals/original-01-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-02",
+    "full": "/originals/original-02.webp",
+    "thumb": "/originals/original-02-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-03",
+    "full": "/originals/original-03.webp",
+    "thumb": "/originals/original-03-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-04",
+    "full": "/originals/original-04.webp",
+    "thumb": "/originals/original-04-sm.webp",
+    "ratio": 0.7503105590062111
+  },
+  {
+    "id": "original-05",
+    "full": "/originals/original-05.webp",
+    "thumb": "/originals/original-05-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-06",
+    "full": "/originals/original-06.webp",
+    "thumb": "/originals/original-06-sm.webp",
+    "ratio": 1.3333333333333333
+  },
+  {
+    "id": "original-07",
+    "full": "/originals/original-07.webp",
+    "thumb": "/originals/original-07-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-08",
+    "full": "/originals/original-08.webp",
+    "thumb": "/originals/original-08-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-09",
+    "full": "/originals/original-09.webp",
+    "thumb": "/originals/original-09-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-10",
+    "full": "/originals/original-10.webp",
+    "thumb": "/originals/original-10-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-11",
+    "full": "/originals/original-11.webp",
+    "thumb": "/originals/original-11-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-12",
+    "full": "/originals/original-12.webp",
+    "thumb": "/originals/original-12-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-13",
+    "full": "/originals/original-13.webp",
+    "thumb": "/originals/original-13-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-14",
+    "full": "/originals/original-14.webp",
+    "thumb": "/originals/original-14-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-15",
+    "full": "/originals/original-15.webp",
+    "thumb": "/originals/original-15-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-16",
+    "full": "/originals/original-16.webp",
+    "thumb": "/originals/original-16-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-17",
+    "full": "/originals/original-17.webp",
+    "thumb": "/originals/original-17-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-18",
+    "full": "/originals/original-18.webp",
+    "thumb": "/originals/original-18-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-19",
+    "full": "/originals/original-19.webp",
+    "thumb": "/originals/original-19-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-20",
+    "full": "/originals/original-20.webp",
+    "thumb": "/originals/original-20-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-21",
+    "full": "/originals/original-21.webp",
+    "thumb": "/originals/original-21-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-22",
+    "full": "/originals/original-22.webp",
+    "thumb": "/originals/original-22-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-23",
+    "full": "/originals/original-23.webp",
+    "thumb": "/originals/original-23-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-24",
+    "full": "/originals/original-24.webp",
+    "thumb": "/originals/original-24-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-25",
+    "full": "/originals/original-25.webp",
+    "thumb": "/originals/original-25-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-26",
+    "full": "/originals/original-26.webp",
+    "thumb": "/originals/original-26-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-27",
+    "full": "/originals/original-27.webp",
+    "thumb": "/originals/original-27-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-28",
+    "full": "/originals/original-28.webp",
+    "thumb": "/originals/original-28-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-29",
+    "full": "/originals/original-29.webp",
+    "thumb": "/originals/original-29-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-30",
+    "full": "/originals/original-30.webp",
+    "thumb": "/originals/original-30-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-31",
+    "full": "/originals/original-31.webp",
+    "thumb": "/originals/original-31-sm.webp",
+    "ratio": 0.8046875
+  },
+  {
+    "id": "original-32",
+    "full": "/originals/original-32.webp",
+    "thumb": "/originals/original-32-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-33",
+    "full": "/originals/original-33.webp",
+    "thumb": "/originals/original-33-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-34",
+    "full": "/originals/original-34.webp",
+    "thumb": "/originals/original-34-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-35",
+    "full": "/originals/original-35.webp",
+    "thumb": "/originals/original-35-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-36",
+    "full": "/originals/original-36.webp",
+    "thumb": "/originals/original-36-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-37",
+    "full": "/originals/original-37.webp",
+    "thumb": "/originals/original-37-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-38",
+    "full": "/originals/original-38.webp",
+    "thumb": "/originals/original-38-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-39",
+    "full": "/originals/original-39.webp",
+    "thumb": "/originals/original-39-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-40",
+    "full": "/originals/original-40.webp",
+    "thumb": "/originals/original-40-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-41",
+    "full": "/originals/original-41.webp",
+    "thumb": "/originals/original-41-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-42",
+    "full": "/originals/original-42.webp",
+    "thumb": "/originals/original-42-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-43",
+    "full": "/originals/original-43.webp",
+    "thumb": "/originals/original-43-sm.webp",
+    "ratio": 0.5625
+  },
+  {
+    "id": "original-44",
+    "full": "/originals/original-44.webp",
+    "thumb": "/originals/original-44-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-45",
+    "full": "/originals/original-45.webp",
+    "thumb": "/originals/original-45-sm.webp",
+    "ratio": 1.3333333333333333
+  },
+  {
+    "id": "original-46",
+    "full": "/originals/original-46.webp",
+    "thumb": "/originals/original-46-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-47",
+    "full": "/originals/original-47.webp",
+    "thumb": "/originals/original-47-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-48",
+    "full": "/originals/original-48.webp",
+    "thumb": "/originals/original-48-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-49",
+    "full": "/originals/original-49.webp",
+    "thumb": "/originals/original-49-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-50",
+    "full": "/originals/original-50.webp",
+    "thumb": "/originals/original-50-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-51",
+    "full": "/originals/original-51.webp",
+    "thumb": "/originals/original-51-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-52",
+    "full": "/originals/original-52.webp",
+    "thumb": "/originals/original-52-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-53",
+    "full": "/originals/original-53.webp",
+    "thumb": "/originals/original-53-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-54",
+    "full": "/originals/original-54.webp",
+    "thumb": "/originals/original-54-sm.webp",
+    "ratio": 1.3333333333333333
+  },
+  {
+    "id": "original-55",
+    "full": "/originals/original-55.webp",
+    "thumb": "/originals/original-55-sm.webp",
+    "ratio": 0.6675
+  },
+  {
+    "id": "original-56",
+    "full": "/originals/original-56.webp",
+    "thumb": "/originals/original-56-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-57",
+    "full": "/originals/original-57.webp",
+    "thumb": "/originals/original-57-sm.webp",
+    "ratio": 1
+  },
+  {
+    "id": "original-58",
+    "full": "/originals/original-58.webp",
+    "thumb": "/originals/original-58-sm.webp",
+    "ratio": 0.75
+  },
+  {
+    "id": "original-59",
+    "full": "/originals/original-59.webp",
+    "thumb": "/originals/original-59-sm.webp",
+    "ratio": 0.5625
+  },
+  {
+    "id": "original-60",
+    "full": "/originals/original-60.webp",
+    "thumb": "/originals/original-60-sm.webp",
+    "ratio": 0.8856799037304453
+  }
+]

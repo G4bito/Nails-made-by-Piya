@@ -1,0 +1,21 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env*
+
+# Local photo intake, previous catalogs and review screenshots
+/qa/
+/*.jpg
+/*.cjs
+/scan.json
+/originals-map.json
+/extra-sets.json
+/src/piya.json
+/public/piya/
+/public/demo/
+/public/originals/original-56*.webp
+/public/originals/original-57*.webp
+/public/originals/original-59*.webp
+/public/originals/original-60*.webp
+/public/sets/set-21.webp
+/public/sets/set-21-sm.webp

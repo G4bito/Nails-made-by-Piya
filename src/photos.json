@@ -1,0 +1,158 @@
+{
+  "1": {
+    "id": "sample-1",
+    "thumb": "/demo/1.webp",
+    "full": "/demo/1.jpg",
+    "ratio": 0.6666666666666666
+  },
+  "2": {
+    "id": "sample-2",
+    "thumb": "/demo/2.webp",
+    "full": "/demo/2.jpg",
+    "ratio": 0.6666666666666666
+  },
+  "4": {
+    "id": "sample-4",
+    "thumb": "/demo/4.webp",
+    "full": "/demo/4.jpg",
+    "ratio": 0.6265664160401002
+  },
+  "5": {
+    "id": "sample-5",
+    "thumb": "/demo/5.webp",
+    "full": "/demo/5.jpg",
+    "ratio": 0.75
+  },
+  "6": {
+    "id": "sample-6",
+    "thumb": "/demo/6.webp",
+    "full": "/demo/6.jpg",
+    "ratio": 0.823271130625686
+  },
+  "7": {
+    "id": "sample-7",
+    "thumb": "/demo/7.webp",
+    "full": "/demo/7.jpg",
+    "ratio": 0.9993337774816788
+  },
+  "8": {
+    "id": "sample-8",
+    "thumb": "/demo/8.webp",
+    "full": "/demo/8.jpg",
+    "ratio": 0.6666666666666666
+  },
+  "10": {
+    "id": "sample-10",
+    "thumb": "/demo/10.webp",
+    "full": "/demo/10.jpg",
+    "ratio": 1.6574585635359116
+  },
+  "11": {
+    "id": "sample-11",
+    "thumb": "/demo/11.webp",
+    "full": "/demo/11.jpg",
+    "ratio": 0.6666666666666666
+  },
+  "12": {
+    "id": "sample-12",
+    "thumb": "/demo/12.webp",
+    "full": "/demo/12.jpg",
+    "ratio": 1.5
+  },
+  "13": {
+    "id": "sample-13",
+    "thumb": "/demo/13.webp",
+    "full": "/demo/13.jpg",
+    "ratio": 0.8
+  },
+  "14": {
+    "id": "sample-14",
+    "thumb": "/demo/14.webp",
+    "full": "/demo/14.jpg",
+    "ratio": 1.5
+  },
+  "16": {
+    "id": "sample-16",
+    "thumb": "/demo/16.webp",
+    "full": "/demo/16.jpg",
+    "ratio": 0.6666666666666666
+  },
+  "19": {
+    "id": "sample-19",
+    "thumb": "/demo/19.webp",
+    "full": "/demo/19.jpg",
+    "ratio": 0.6634232640424591
+  },
+  "22": {
+    "id": "sample-22",
+    "thumb": "/demo/22.webp",
+    "full": "/demo/22.jpg",
+    "ratio": 1.4031805425631432
+  },
+  "23": {
+    "id": "sample-23",
+    "thumb": "/demo/23.webp",
+    "full": "/demo/23.jpg",
+    "ratio": 0.6666666666666666
+  },
+  "30": {
+    "id": "sample-30",
+    "thumb": "/demo/30.webp",
+    "full": "/demo/30.jpg",
+    "ratio": 0.562429696287964
+  },
+  "31": {
+    "id": "sample-31",
+    "thumb": "/demo/31.webp",
+    "full": "/demo/31.jpg",
+    "ratio": 0.562429696287964
+  },
+  "33": {
+    "id": "sample-33",
+    "thumb": "/demo/33.webp",
+    "full": "/demo/33.jpg",
+    "ratio": 0.562429696287964
+  },
+  "34": {
+    "id": "sample-34",
+    "thumb": "/demo/34.webp",
+    "full": "/demo/34.jpg",
+    "ratio": 1.5
+  },
+  "35": {
+    "id": "sample-35",
+    "thumb": "/demo/35.webp",
+    "full": "/demo/35.jpg",
+    "ratio": 0.6666666666666666
+  },
+  "36": {
+    "id": "sample-36",
+    "thumb": "/demo/36.webp",
+    "full": "/demo/36.jpg",
+    "ratio": 1.5
+  },
+  "37": {
+    "id": "sample-37",
+    "thumb": "/demo/37.webp",
+    "full": "/demo/37.jpg",
+    "ratio": 1.5
+  },
+  "38": {
+    "id": "sample-38",
+    "thumb": "/demo/38.webp",
+    "full": "/demo/38.jpg",
+    "ratio": 0.562429696287964
+  },
+  "48": {
+    "id": "sample-48",
+    "thumb": "/demo/48.webp",
+    "full": "/demo/48.jpg",
+    "ratio": 0.75
+  },
+  "49": {
+    "id": "sample-49",
+    "thumb": "/demo/49.webp",
+    "full": "/demo/49.jpg",
+    "ratio": 1.5075376884422111
+  }
+}

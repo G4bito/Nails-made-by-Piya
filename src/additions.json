@@ -1,0 +1,1508 @@
+[
+  {
+    "title": "Blue Porcelain",
+    "color": "Blue",
+    "style": "Floral",
+    "shape": "Stiletto",
+    "images": [
+      {
+        "id": "set-21",
+        "full": "/sets/set-21.webp",
+        "thumb": "/sets/set-21-sm.webp",
+        "ratio": 0.7502548419979612
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Lavender Silk",
+    "color": "Pink",
+    "style": "Luxury",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-29",
+        "full": "/sets/set-29.webp",
+        "thumb": "/sets/set-29-sm.webp",
+        "ratio": 0.75
+      },
+      {
+        "id": "set-30",
+        "full": "/sets/set-30.webp",
+        "thumb": "/sets/set-30-sm.webp",
+        "ratio": 0.75
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "All Hallows",
+    "color": "Multicolor",
+    "style": "3D Art",
+    "shape": "Stiletto",
+    "images": [
+      {
+        "id": "set-31",
+        "full": "/sets/set-31.webp",
+        "thumb": "/sets/set-31-sm.webp",
+        "ratio": 0.75
+      },
+      {
+        "id": "set-32",
+        "full": "/sets/set-32.webp",
+        "thumb": "/sets/set-32-sm.webp",
+        "ratio": 0.75
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Silver Dahlia",
+    "color": "White",
+    "style": "Floral",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-47",
+        "full": "/sets/set-47.webp",
+        "thumb": "/sets/set-47-sm.webp",
+        "ratio": 0.75
+      },
+      {
+        "id": "set-48",
+        "full": "/sets/set-48.webp",
+        "thumb": "/sets/set-48-sm.webp",
+        "ratio": 0.75
+      }
+    ],
+    "collection": 2
+  },
+  {
+    "title": "Tiny Daisies",
+    "color": "Pink",
+    "style": "Floral",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-50",
+        "full": "/sets/set-50.webp",
+        "thumb": "/sets/set-50-sm.webp",
+        "ratio": 0.75
+      },
+      {
+        "id": "set-49",
+        "full": "/sets/set-49.webp",
+        "thumb": "/sets/set-49-sm.webp",
+        "ratio": 0.75
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "Crimson Mirror",
+    "color": "Red",
+    "style": "Chrome",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-52",
+        "full": "/sets/set-52.webp",
+        "thumb": "/sets/set-52-sm.webp",
+        "ratio": 0.75
+      },
+      {
+        "id": "set-51",
+        "full": "/sets/set-51.webp",
+        "thumb": "/sets/set-51-sm.webp",
+        "ratio": 0.75
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Rose Glaze",
+    "color": "Pink",
+    "style": "Minimalist",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-54",
+        "full": "/sets/set-54.webp",
+        "thumb": "/sets/set-54-sm.webp",
+        "ratio": 0.75
+      },
+      {
+        "id": "set-53",
+        "full": "/sets/set-53.webp",
+        "thumb": "/sets/set-53-sm.webp",
+        "ratio": 0.75
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "Wild Spots",
+    "color": "Multicolor",
+    "style": "Abstract",
+    "shape": "Oval",
+    "images": [
+      {
+        "id": "set-55",
+        "full": "/sets/set-55.webp",
+        "thumb": "/sets/set-55-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Ink Strokes",
+    "color": "Black",
+    "style": "Abstract",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-56",
+        "full": "/sets/set-56.webp",
+        "thumb": "/sets/set-56-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Garnet Wings",
+    "color": "Red",
+    "style": "3D Art",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-57",
+        "full": "/sets/set-57.webp",
+        "thumb": "/sets/set-57-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-101",
+        "full": "/sets/set-101.webp",
+        "thumb": "/sets/set-101-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Lemon Bow",
+    "color": "Multicolor",
+    "style": "Coquette",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-58",
+        "full": "/sets/set-58.webp",
+        "thumb": "/sets/set-58-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-108",
+        "full": "/sets/set-108.webp",
+        "thumb": "/sets/set-108-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Oat Milk",
+    "color": "Nude",
+    "style": "Minimalist",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-59",
+        "full": "/sets/set-59.webp",
+        "thumb": "/sets/set-59-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-169",
+        "full": "/sets/set-169.webp",
+        "thumb": "/sets/set-169-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Pearl Drop",
+    "color": "Nude",
+    "style": "Luxury",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-60",
+        "full": "/sets/set-60.webp",
+        "thumb": "/sets/set-60-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-61",
+        "full": "/sets/set-61.webp",
+        "thumb": "/sets/set-61-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-123",
+        "full": "/sets/set-123.webp",
+        "thumb": "/sets/set-123-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Electric Blue",
+    "color": "Blue",
+    "style": "Abstract",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-62",
+        "full": "/sets/set-62.webp",
+        "thumb": "/sets/set-62-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-160",
+        "full": "/sets/set-160.webp",
+        "thumb": "/sets/set-160-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Frosted Gold",
+    "color": "Pink",
+    "style": "Luxury",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-63",
+        "full": "/sets/set-63.webp",
+        "thumb": "/sets/set-63-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-183",
+        "full": "/sets/set-183.webp",
+        "thumb": "/sets/set-183-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-152",
+        "full": "/sets/set-152.webp",
+        "thumb": "/sets/set-152-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "White Orchid",
+    "color": "White",
+    "style": "Floral",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-78",
+        "full": "/sets/set-78.webp",
+        "thumb": "/sets/set-78-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-126",
+        "full": "/sets/set-126.webp",
+        "thumb": "/sets/set-126-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 2
+  },
+  {
+    "title": "Cabernet",
+    "color": "Red",
+    "style": "Minimalist",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-79",
+        "full": "/sets/set-79.webp",
+        "thumb": "/sets/set-79-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-185",
+        "full": "/sets/set-185.webp",
+        "thumb": "/sets/set-185-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Gold Leaf",
+    "color": "Gold",
+    "style": "French Tips",
+    "shape": "Round",
+    "images": [
+      {
+        "id": "set-80",
+        "full": "/sets/set-80.webp",
+        "thumb": "/sets/set-80-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-113",
+        "full": "/sets/set-113.webp",
+        "thumb": "/sets/set-113-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Caramel Glaze",
+    "color": "Brown",
+    "style": "Minimalist",
+    "shape": "Oval",
+    "images": [
+      {
+        "id": "set-81",
+        "full": "/sets/set-81.webp",
+        "thumb": "/sets/set-81-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-128",
+        "full": "/sets/set-128.webp",
+        "thumb": "/sets/set-128-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-143",
+        "full": "/sets/set-143.webp",
+        "thumb": "/sets/set-143-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Gilded Waves",
+    "color": "Gold",
+    "style": "Abstract",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-82",
+        "full": "/sets/set-82.webp",
+        "thumb": "/sets/set-82-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-94",
+        "full": "/sets/set-94.webp",
+        "thumb": "/sets/set-94-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Vermilion",
+    "color": "Red",
+    "style": "Minimalist",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-83",
+        "full": "/sets/set-83.webp",
+        "thumb": "/sets/set-83-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-88",
+        "full": "/sets/set-88.webp",
+        "thumb": "/sets/set-88-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Rose Quartz",
+    "color": "Pink",
+    "style": "Luxury",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-84",
+        "full": "/sets/set-84.webp",
+        "thumb": "/sets/set-84-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-151",
+        "full": "/sets/set-151.webp",
+        "thumb": "/sets/set-151-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "Holiday Ribbon",
+    "color": "Red",
+    "style": "Coquette",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-85",
+        "full": "/sets/set-85.webp",
+        "thumb": "/sets/set-85-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Sandstone",
+    "color": "Nude",
+    "style": "Luxury",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-86",
+        "full": "/sets/set-86.webp",
+        "thumb": "/sets/set-86-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Butterfly Kiss",
+    "color": "Pink",
+    "style": "3D Art",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-89",
+        "full": "/sets/set-89.webp",
+        "thumb": "/sets/set-89-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-103",
+        "full": "/sets/set-103.webp",
+        "thumb": "/sets/set-103-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "Snow Dust",
+    "color": "White",
+    "style": "Luxury",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-90",
+        "full": "/sets/set-90.webp",
+        "thumb": "/sets/set-90-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-91",
+        "full": "/sets/set-91.webp",
+        "thumb": "/sets/set-91-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 2
+  },
+  {
+    "title": "Velvet Paw",
+    "color": "Red",
+    "style": "Abstract",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-92",
+        "full": "/sets/set-92.webp",
+        "thumb": "/sets/set-92-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-154",
+        "full": "/sets/set-154.webp",
+        "thumb": "/sets/set-154-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-177",
+        "full": "/sets/set-177.webp",
+        "thumb": "/sets/set-177-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Citrus Pop",
+    "color": "Multicolor",
+    "style": "3D Art",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-93",
+        "full": "/sets/set-93.webp",
+        "thumb": "/sets/set-93-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-119",
+        "full": "/sets/set-119.webp",
+        "thumb": "/sets/set-119-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-148",
+        "full": "/sets/set-148.webp",
+        "thumb": "/sets/set-148-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Espresso Lines",
+    "color": "Brown",
+    "style": "Abstract",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-95",
+        "full": "/sets/set-95.webp",
+        "thumb": "/sets/set-95-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-187",
+        "full": "/sets/set-187.webp",
+        "thumb": "/sets/set-187-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Bare Silk",
+    "color": "Nude",
+    "style": "Minimalist",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-97",
+        "full": "/sets/set-97.webp",
+        "thumb": "/sets/set-97-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-167",
+        "full": "/sets/set-167.webp",
+        "thumb": "/sets/set-167-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-190",
+        "full": "/sets/set-190.webp",
+        "thumb": "/sets/set-190-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-170",
+        "full": "/sets/set-170.webp",
+        "thumb": "/sets/set-170-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Sorbet Swirls",
+    "color": "Multicolor",
+    "style": "Abstract",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-98",
+        "full": "/sets/set-98.webp",
+        "thumb": "/sets/set-98-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-145",
+        "full": "/sets/set-145.webp",
+        "thumb": "/sets/set-145-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-182",
+        "full": "/sets/set-182.webp",
+        "thumb": "/sets/set-182-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Blue Skies",
+    "color": "Blue",
+    "style": "Abstract",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-99",
+        "full": "/sets/set-99.webp",
+        "thumb": "/sets/set-99-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Crystal Veil",
+    "color": "White",
+    "style": "Luxury",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-87",
+        "full": "/sets/set-87.webp",
+        "thumb": "/sets/set-87-sm.webp",
+        "ratio": 0.9773755656108597
+      }
+    ],
+    "collection": 2
+  },
+  {
+    "title": "Tiger Glass",
+    "color": "Brown",
+    "style": "Abstract",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-100",
+        "full": "/sets/set-100.webp",
+        "thumb": "/sets/set-100-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-146",
+        "full": "/sets/set-146.webp",
+        "thumb": "/sets/set-146-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-198",
+        "full": "/sets/set-198.webp",
+        "thumb": "/sets/set-198-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Sea Treasures",
+    "color": "Blue",
+    "style": "3D Art",
+    "shape": "",
+    "images": [
+      {
+        "id": "set-102",
+        "full": "/sets/set-102.webp",
+        "thumb": "/sets/set-102-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-147",
+        "full": "/sets/set-147.webp",
+        "thumb": "/sets/set-147-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 5
+  },
+  {
+    "title": "Bubblegum Blossom",
+    "color": "Pink",
+    "style": "Floral",
+    "shape": "Round",
+    "images": [
+      {
+        "id": "set-104",
+        "full": "/sets/set-104.webp",
+        "thumb": "/sets/set-104-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "Honey Stars",
+    "color": "Nude",
+    "style": "Luxury",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-105",
+        "full": "/sets/set-105.webp",
+        "thumb": "/sets/set-105-sm.webp",
+        "ratio": 0.75
+      },
+      {
+        "id": "set-118",
+        "full": "/sets/set-118.webp",
+        "thumb": "/sets/set-118-sm.webp",
+        "ratio": 0.75
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Graphite Edge",
+    "color": "Black",
+    "style": "French Tips",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-106",
+        "full": "/sets/set-106.webp",
+        "thumb": "/sets/set-106-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 2
+  },
+  {
+    "title": "Blue Ink",
+    "color": "Blue",
+    "style": "Abstract",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-107",
+        "full": "/sets/set-107.webp",
+        "thumb": "/sets/set-107-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-140",
+        "full": "/sets/set-140.webp",
+        "thumb": "/sets/set-140-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Peach Shimmer",
+    "color": "Nude",
+    "style": "Luxury",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-110",
+        "full": "/sets/set-110.webp",
+        "thumb": "/sets/set-110-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-168",
+        "full": "/sets/set-168.webp",
+        "thumb": "/sets/set-168-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Shell Pink",
+    "color": "Pink",
+    "style": "3D Art",
+    "shape": "Stiletto",
+    "images": [
+      {
+        "id": "set-111",
+        "full": "/sets/set-111.webp",
+        "thumb": "/sets/set-111-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-157",
+        "full": "/sets/set-157.webp",
+        "thumb": "/sets/set-157-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "Black Cherry",
+    "color": "Black",
+    "style": "French Tips",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-112",
+        "full": "/sets/set-112.webp",
+        "thumb": "/sets/set-112-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-186",
+        "full": "/sets/set-186.webp",
+        "thumb": "/sets/set-186-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-176",
+        "full": "/sets/set-176.webp",
+        "thumb": "/sets/set-176-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Diamond Dust",
+    "color": "White",
+    "style": "Luxury",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-114",
+        "full": "/sets/set-114.webp",
+        "thumb": "/sets/set-114-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-159",
+        "full": "/sets/set-159.webp",
+        "thumb": "/sets/set-159-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 2
+  },
+  {
+    "title": "Orbit",
+    "color": "Pink",
+    "style": "Abstract",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-115",
+        "full": "/sets/set-115.webp",
+        "thumb": "/sets/set-115-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-180",
+        "full": "/sets/set-180.webp",
+        "thumb": "/sets/set-180-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "Mauve Frost",
+    "color": "Pink",
+    "style": "Luxury",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-116",
+        "full": "/sets/set-116.webp",
+        "thumb": "/sets/set-116-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-124",
+        "full": "/sets/set-124.webp",
+        "thumb": "/sets/set-124-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-171",
+        "full": "/sets/set-171.webp",
+        "thumb": "/sets/set-171-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "Golden Thread",
+    "color": "Gold",
+    "style": "French Tips",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-117",
+        "full": "/sets/set-117.webp",
+        "thumb": "/sets/set-117-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-153",
+        "full": "/sets/set-153.webp",
+        "thumb": "/sets/set-153-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Marigold",
+    "color": "Multicolor",
+    "style": "Floral",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-120",
+        "full": "/sets/set-120.webp",
+        "thumb": "/sets/set-120-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-178",
+        "full": "/sets/set-178.webp",
+        "thumb": "/sets/set-178-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Starlight",
+    "color": "White",
+    "style": "Minimalist",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-121",
+        "full": "/sets/set-121.webp",
+        "thumb": "/sets/set-121-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-130",
+        "full": "/sets/set-130.webp",
+        "thumb": "/sets/set-130-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 2
+  },
+  {
+    "title": "Coffee Swirl",
+    "color": "Brown",
+    "style": "Abstract",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-122",
+        "full": "/sets/set-122.webp",
+        "thumb": "/sets/set-122-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-125",
+        "full": "/sets/set-125.webp",
+        "thumb": "/sets/set-125-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-139",
+        "full": "/sets/set-139.webp",
+        "thumb": "/sets/set-139-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Magnetic Rouge",
+    "color": "Red",
+    "style": "Cat Eye",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-127",
+        "full": "/sets/set-127.webp",
+        "thumb": "/sets/set-127-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Pink Dew",
+    "color": "Pink",
+    "style": "Minimalist",
+    "shape": "Oval",
+    "images": [
+      {
+        "id": "set-129",
+        "full": "/sets/set-129.webp",
+        "thumb": "/sets/set-129-sm.webp",
+        "ratio": 0.8177777777777778
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "Cocoa Blossom",
+    "color": "Brown",
+    "style": "Floral",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-131",
+        "full": "/sets/set-131.webp",
+        "thumb": "/sets/set-131-sm.webp",
+        "ratio": 0.6666666666666666
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Lemon Sherbet",
+    "color": "Multicolor",
+    "style": "3D Art",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-132",
+        "full": "/sets/set-132.webp",
+        "thumb": "/sets/set-132-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-175",
+        "full": "/sets/set-175.webp",
+        "thumb": "/sets/set-175-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-181",
+        "full": "/sets/set-181.webp",
+        "thumb": "/sets/set-181-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-184",
+        "full": "/sets/set-184.webp",
+        "thumb": "/sets/set-184-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Moonstone",
+    "color": "White",
+    "style": "Chrome",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-133",
+        "full": "/sets/set-133.webp",
+        "thumb": "/sets/set-133-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-155",
+        "full": "/sets/set-155.webp",
+        "thumb": "/sets/set-155-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 2
+  },
+  {
+    "title": "Sunbeam",
+    "color": "Gold",
+    "style": "French Tips",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-134",
+        "full": "/sets/set-134.webp",
+        "thumb": "/sets/set-134-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Milk & Rose",
+    "color": "White",
+    "style": "French Tips",
+    "shape": "Round",
+    "images": [
+      {
+        "id": "set-135",
+        "full": "/sets/set-135.webp",
+        "thumb": "/sets/set-135-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-158",
+        "full": "/sets/set-158.webp",
+        "thumb": "/sets/set-158-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 2
+  },
+  {
+    "title": "Camellia",
+    "color": "Pink",
+    "style": "3D Art",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-136",
+        "full": "/sets/set-136.webp",
+        "thumb": "/sets/set-136-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-164",
+        "full": "/sets/set-164.webp",
+        "thumb": "/sets/set-164-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "Silver Lining",
+    "color": "Nude",
+    "style": "French Tips",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-137",
+        "full": "/sets/set-137.webp",
+        "thumb": "/sets/set-137-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Cherry Drops",
+    "color": "Red",
+    "style": "French Tips",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-138",
+        "full": "/sets/set-138.webp",
+        "thumb": "/sets/set-138-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-174",
+        "full": "/sets/set-174.webp",
+        "thumb": "/sets/set-174-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Classic French",
+    "color": "White",
+    "style": "French Tips",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-141",
+        "full": "/sets/set-141.webp",
+        "thumb": "/sets/set-141-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-173",
+        "full": "/sets/set-173.webp",
+        "thumb": "/sets/set-173-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 2
+  },
+  {
+    "title": "Ribbon Pair",
+    "color": "Pink",
+    "style": "Coquette",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-142",
+        "full": "/sets/set-142.webp",
+        "thumb": "/sets/set-142-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-172",
+        "full": "/sets/set-172.webp",
+        "thumb": "/sets/set-172-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "Coconut Cream",
+    "color": "White",
+    "style": "French Tips",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-144",
+        "full": "/sets/set-144.webp",
+        "thumb": "/sets/set-144-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 2
+  },
+  {
+    "title": "Enchanted Garden",
+    "color": "Multicolor",
+    "style": "3D Art",
+    "shape": "",
+    "images": [
+      {
+        "id": "set-149",
+        "full": "/sets/set-149.webp",
+        "thumb": "/sets/set-149-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-150",
+        "full": "/sets/set-150.webp",
+        "thumb": "/sets/set-150-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-179",
+        "full": "/sets/set-179.webp",
+        "thumb": "/sets/set-179-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-194",
+        "full": "/sets/set-194.webp",
+        "thumb": "/sets/set-194-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 5
+  },
+  {
+    "title": "Bare Outline",
+    "color": "Nude",
+    "style": "Abstract",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-161",
+        "full": "/sets/set-161.webp",
+        "thumb": "/sets/set-161-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 4
+  },
+  {
+    "title": "Opal Dust",
+    "color": "White",
+    "style": "Chrome",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-162",
+        "full": "/sets/set-162.webp",
+        "thumb": "/sets/set-162-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 2
+  },
+  {
+    "title": "Hibiscus",
+    "color": "Red",
+    "style": "Floral",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-163",
+        "full": "/sets/set-163.webp",
+        "thumb": "/sets/set-163-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-193",
+        "full": "/sets/set-193.webp",
+        "thumb": "/sets/set-193-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Sculpted Scarlet",
+    "color": "Red",
+    "style": "3D Art",
+    "shape": "Coffin",
+    "images": [
+      {
+        "id": "set-165",
+        "full": "/sets/set-165.webp",
+        "thumb": "/sets/set-165-sm.webp",
+        "ratio": 0.8
+      },
+      {
+        "id": "set-166",
+        "full": "/sets/set-166.webp",
+        "thumb": "/sets/set-166-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Ribbon Rouge",
+    "color": "Red",
+    "style": "Coquette",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-188",
+        "full": "/sets/set-188.webp",
+        "thumb": "/sets/set-188-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Cobalt Bloom",
+    "color": "Blue",
+    "style": "Floral",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-189",
+        "full": "/sets/set-189.webp",
+        "thumb": "/sets/set-189-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 3
+  },
+  {
+    "title": "Satin Bow",
+    "color": "White",
+    "style": "Coquette",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-191",
+        "full": "/sets/set-191.webp",
+        "thumb": "/sets/set-191-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 2
+  },
+  {
+    "title": "Petal Fade",
+    "color": "Pink",
+    "style": "Minimalist",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-192",
+        "full": "/sets/set-192.webp",
+        "thumb": "/sets/set-192-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 1
+  },
+  {
+    "title": "Starflower",
+    "color": "Red",
+    "style": "Floral",
+    "shape": "Almond",
+    "images": [
+      {
+        "id": "set-195",
+        "full": "/sets/set-195.webp",
+        "thumb": "/sets/set-195-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Candy Apple",
+    "color": "Red",
+    "style": "Minimalist",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-196",
+        "full": "/sets/set-196.webp",
+        "thumb": "/sets/set-196-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  },
+  {
+    "title": "Ember",
+    "color": "Red",
+    "style": "Cat Eye",
+    "shape": "Square",
+    "images": [
+      {
+        "id": "set-197",
+        "full": "/sets/set-197.webp",
+        "thumb": "/sets/set-197-sm.webp",
+        "ratio": 0.8
+      }
+    ],
+    "collection": 0
+  }
+]
