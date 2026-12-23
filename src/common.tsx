@@ -5,7 +5,6 @@ import {
   type PortfolioImage,
   type PortfolioWork,
   useArchive,
-  toast,
   pad,
 } from "./model";
 import {
@@ -59,6 +58,7 @@ export function Photo({
       loading={full || eager ? "eager" : "lazy"}
       src={url || (full ? photo.full : photo.thumb) || undefined}
       alt={alt}
+      onLoad={(e) => (e.currentTarget.dataset.ready = "true")}
       onError={() => fail(true)}
     />
   );
@@ -101,11 +101,13 @@ export function Viewer({
   w,
   close,
   preview = false,
+  previous,
   next,
 }: {
   w: PortfolioWork;
   close: () => void;
   preview?: boolean;
+  previous?: () => void;
   next?: () => void;
 }) {
   const [i, index] = useState(0),
@@ -114,14 +116,26 @@ export function Viewer({
     [pos, pan] = useState([0, 0]),
     start = useRef([0, 0, 0, 1]),
     last = useRef(0);
+  const [copied, copy] = useState(false),
+    [direction, turn] = useState(0);
   const n = w.images.length,
     cat = useArchive().data!.categories.find(
       (c) => c.id === w.category && c.visible,
     );
+  const choices = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const rail = choices.current;
+    const active = rail?.children[i] as HTMLElement | undefined;
+    if (rail && active)
+      rail.scrollLeft =
+        active.offsetLeft - (rail.clientWidth - active.offsetWidth) / 2;
+  }, [i]);
   function move(by: number) {
+    turn(Math.sign(by));
     index((j) => (j + n + by) % n);
     set(1);
     pan([0, 0]);
+    hide(false);
   }
   function toggle() {
     set(zoom === 1 ? 2 : 1);
@@ -134,7 +148,8 @@ export function Viewer({
       if (navigator.share) await navigator.share({ url, title: w.title });
       else {
         await navigator.clipboard.writeText(url);
-        toast("Link copied.", "info");
+        copy(true);
+        setTimeout(() => copy(false), 2500);
       }
     } catch (e) {
       if ((e as Error).name !== "AbortError")
@@ -146,8 +161,14 @@ export function Viewer({
       <div
         className={hidden ? "conceal" : ""}
         onKeyDown={(e) => {
-          if (e.key === "ArrowRight") move(1);
-          if (e.key === "ArrowLeft") move(-1);
+          if (e.key === "ArrowRight") {
+            if (e.shiftKey || n === 1) next?.();
+            else move(1);
+          }
+          if (e.key === "ArrowLeft") {
+            if (e.shiftKey || n === 1) previous?.();
+            else move(-1);
+          }
         }}
       >
         <div className="tools">
@@ -164,11 +185,12 @@ export function Viewer({
           {!preview && (
             <button onClick={share} aria-label="Share">
               <Share2 />
+              {copied && <output>Link copied</output>}
             </button>
           )}
         </div>
         <div
-          className="stage"
+          className={"stage " + (zoom > 1 ? "enlarged" : "")}
           onClick={() => {
             if (Date.now() - last.current < 330) toggle();
             else hide(!hidden);
@@ -202,7 +224,12 @@ export function Viewer({
                 ),
               );
             else if (zoom > 1) {
-              pan(([u, v]) => [u + a.clientX - x, v + a.clientY - y]);
+              const bound = (distance: number, extent: number) =>
+                Math.min(extent, Math.max(-extent, distance));
+              pan(([u, v]) => [
+                bound(u + a.clientX - x, (innerWidth * (zoom - 1)) / 2),
+                bound(v + a.clientY - y, (innerHeight * (zoom - 1)) / 2),
+              ]);
               start.current = [a.clientX, a.clientY, 0, z];
             }
           }}
@@ -210,7 +237,18 @@ export function Viewer({
             if (zoom === 1) {
               pan([0, 0]);
               const dx = e.changedTouches[0].clientX - start.current[0];
-              if (!start.current[2] && Math.abs(dx) > 45) move(dx < 0 ? 1 : -1);
+              const dy = e.changedTouches[0].clientY - start.current[1];
+              if (
+                !start.current[2] &&
+                Math.abs(dx) > 45 &&
+                Math.abs(dx) > Math.abs(dy)
+              ) {
+                if (n === 1) {
+                  if (dx < 0) next?.();
+                  else previous?.();
+                } else move(dx < 0 ? 1 : -1);
+              } else if (!start.current[2] && dy > 110 && Math.abs(dx) < 50)
+                close();
             }
           }}
           onPointerMove={(e) => {
@@ -223,6 +261,9 @@ export function Viewer({
         >
           <div
             key={i}
+            className={
+              direction > 0 ? "forward" : direction < 0 ? "backward" : ""
+            }
             style={{
               transform:
                 "translate(" +
@@ -248,13 +289,43 @@ export function Viewer({
           </div>
         )}
         <div className="caption">
-          {next && (
-            <button className="next-design" onClick={next}>
-              Next design <ArrowRight />
-            </button>
+          {n > 1 && (
+            <div
+              ref={choices}
+              className="photo-choices"
+              aria-label="Photographs"
+            >
+              {w.images.map((photo, j) => (
+                <button
+                  key={photo.id}
+                  aria-label={"Photo " + (j + 1)}
+                  aria-pressed={i === j}
+                  onClick={() => move(j - i)}
+                >
+                  <Photo photo={photo} alt="" eager />
+                </button>
+              ))}
+            </div>
           )}
+          <div className="design-actions">
+            {previous && (
+              <button onClick={previous} aria-label="Previous design">
+                <ArrowLeft />
+              </button>
+            )}
+            {next && (
+              <button className="next-design" onClick={next}>
+                Next design <ArrowRight />
+              </button>
+            )}
+          </div>
           <h3>{w.title}</h3>
-          {cat?.name} · {w.id} {w.demo && " · Sample"}
+          <div className="traits">
+            {[cat?.name, ...w.style, w.shape, w.id]
+              .filter(Boolean)
+              .join(" \u00b7 ")}
+          </div>{" "}
+          {w.demo && " · Sample"}
           {w.description && <p>{w.description}</p>}
         </div>
       </div>

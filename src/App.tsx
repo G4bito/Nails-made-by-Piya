@@ -1,5 +1,7 @@
+import { Hero } from "./Hero";
+import { Directory } from "./Directory";
+import { usePublic } from "./usePublic";
 import { Save, useSaved } from "./Saved";
-import { Heart, Layers, Maximize2 } from "lucide-react";
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import {
   Link,
@@ -9,15 +11,15 @@ import {
   useLocation,
   useNavigate,
   useParams,
+  useSearchParams,
 } from "react-router-dom";
 import {
+  Heart,
+  Layers,
+  Search,
+  ChevronDown,
   ArrowUpRight,
-  ArrowDownRight,
   ArrowUp,
-  ArrowLeft,
-  ArrowRight,
-  Pause,
-  Play,
   X,
   SlidersHorizontal,
   LayoutDashboard,
@@ -29,7 +31,6 @@ import {
   useArchive,
   useToasts,
   dismiss,
-  pad,
   ordered,
   styles,
   shapes,
@@ -41,17 +42,6 @@ import {
 } from "./model";
 import { Viewer, Photo, Modal } from "./common";
 const Admin = lazy(() => import("./Admin"));
-function usePublic() {
-  const data = useArchive().data!,
-    works = data.works.filter((w) => w.status === "Published"),
-    categories = data.categories.filter((c) => c.visible),
-    collections = data.settings.collections
-      ? data.collections.filter(
-          (c) => c.visible && ordered(c.ids, works).length,
-        )
-      : [];
-  return { ...data, works, categories, collections };
-}
 function Toasts() {
   const list = useToasts();
   return (
@@ -86,17 +76,22 @@ export default function App() {
             <Header />
             <main key={base.pathname}>
               <Routes location={base}>
-                <Route path="/" element={<Home />} />
+                <Route
+                  path="/"
+                  element={<Home obscured={Boolean(loc.state?.background)} />}
+                />
                 <Route path="/gallery" element={<Gallery />} />
                 <Route path="/collections" element={<Directory />} />
                 <Route path="/collections/:slug" element={<Gallery />} />
-                <Route path="/work/:slug" element={<Gallery />} />
+                <Route path="/work/:slug" element={null} />
                 <Route path="*" element={<Missing />} />
               </Routes>
             </main>
             <footer>
-              <b>NM</b> {data.settings.heading} {data.settings.name} ©{" "}
-              {new Date().getFullYear()}
+              <Link className="brand" to="/">
+                {data.settings.heading} <i>{data.settings.name}</i>
+              </Link>{" "}
+              <span>&copy; {new Date().getFullYear()}</span>
               <button
                 onClick={() =>
                   window.scrollTo({
@@ -140,6 +135,11 @@ function Detail() {
   const sequence: Work[] = loc.state?.sequence
     ? ordered(loc.state.sequence, works)
     : works;
+  const previous =
+    sequence[
+      (sequence.findIndex((x) => x.id === w?.id) + sequence.length - 1) %
+        sequence.length
+    ];
   const next =
     sequence[(sequence.findIndex((x) => x.id === w?.id) + 1) % sequence.length];
   return w ? (
@@ -147,6 +147,12 @@ function Detail() {
       key={w.id}
       w={w}
       close={close}
+      previous={
+        sequence.length > 1 && previous
+          ? () =>
+              go("/work/" + previous.slug, { replace: true, state: loc.state })
+          : undefined
+      }
       next={
         sequence.length > 1 && next
           ? () => go("/work/" + next.slug, { replace: true, state: loc.state })
@@ -161,10 +167,12 @@ function Detail() {
   );
 }
 function Header() {
+  const saved = useSaved((s) => s.ids);
   const [menu, open] = useState(false),
     [scroll, set] = useState(""),
     loc = useLocation(),
-    { settings, collections } = usePublic();
+    { settings, collections, works } = usePublic();
+  const count = works.filter((w) => saved.includes(w.id)).length;
   useEffect(() => {
     open(false);
   }, [loc.pathname]);
@@ -196,6 +204,16 @@ function Header() {
           {settings.heading} <i>{settings.name}</i>
         </Link>
         <nav>{links}</nav>
+        <Link
+          onClick={() => window.scrollTo(0, 0)}
+          className="saved-link"
+          aria-label={"Saved designs (" + count + ")"}
+          title="Saved designs"
+          to="/gallery?saved=1"
+        >
+          <Heart />
+          {count > 0 && <span>{count}</span>}
+        </Link>
         <button
           aria-label="Open menu"
           className="burger"
@@ -210,143 +228,43 @@ function Header() {
           <button aria-label="Close menu" onClick={() => open(false)}>
             <X />
           </button>
+          <small>Explore</small>
           {links}
+          <Link to="/gallery?saved=1" onClick={() => open(false)}>
+            Saved <sup>{count}</sup>
+          </Link>
         </Modal>
       )}
     </>
   );
 }
-function Home() {
-  const loc = useLocation();
-  const { works, settings: s, collections } = usePublic(),
-    featured = works.filter((w) => w.featured),
-    custom = ordered(s.hero, works),
-    slides = custom.length ? custom : works.slice(0, 4),
-    n = slides.length;
-  const [index, set] = useState(0),
-    reduce = useReducedMotion(),
-    [paused, pause] = useState(!!reduce),
-    [held, hold] = useState(false),
-    touch = useRef(0),
-    active = index % n,
-    playing = loc.pathname === "/" && !held && !paused && n > 1;
-  useEffect(() => {
-    if (playing) {
-      const t = setTimeout(() => set((i) => (i + 1) % n), s.seconds * 1000);
-      return () => clearTimeout(t);
-    }
-  }, [playing, index, n, s.seconds]);
+function Home({ obscured }: { obscured: boolean }) {
+  const { works, settings: s, collections } = usePublic();
+  const featured = works.filter((w) => w.featured),
+    custom = ordered(s.hero, works);
+  const picks = (featured.length ? featured : works).slice(0, 8);
   return (
     <>
-      <section
-        className="hero"
-        onTouchCancel={() => hold(false)}
-        onTouchStart={(e) => {
-          touch.current = e.touches[0].clientX;
-          hold(true);
-        }}
-        onTouchEnd={(e) => {
-          const dx = e.changedTouches[0].clientX - touch.current;
-          if (n && Math.abs(dx) > 45) set((index + n + (dx < 0 ? 1 : -1)) % n);
-          hold(false);
-        }}
-      >
-        {slides.map((w, i) => (
-          <div className={"slide " + (i === active ? "show" : "")} key={w.id}>
-            {(i === active ||
-              i === (active + 1) % n ||
-              i === (active + n - 1) % n) && (
-              <Photo full photo={w.images[0]} focus={w.focus} alt={w.title} />
-            )}
-          </div>
-        ))}
-        <div className="veil" />
-        {slides[active] && (
-          <Link
-            className="open-slide"
-            state={{ background: loc, sequence: slides.map((w) => w.id) }}
-            to={"/work/" + slides[active].slug}
-            aria-label={"View " + slides[active].title}
-          >
-            <span key={active}>
-              <Maximize2 />
-              {slides[active].title}
-            </span>
-          </Link>
-        )}
-        <div className="identity">
-          <small>
-            {s.subtitle}
-            {slides[active]?.demo && <span className="sample">Sample</span>}
-          </small>
-          <h1>{s.heading}</h1>
-          <i>{s.name}</i>
-          <Link className="line" to="/gallery">
-            Explore Works <ArrowDownRight size={19} />
-          </Link>
-        </div>
-        {n > 1 && (
-          <div
-            className="controls"
-            onMouseEnter={() => hold(true)}
-            onMouseLeave={() => hold(false)}
-          >
-            <button
-              aria-label={paused ? "Play" : "Pause"}
-              onClick={() => pause(!paused)}
-            >
-              {paused ? <Play /> : <Pause />}
-            </button>
-            {pad(active + 1)}
-            <div className="slide-picker">
-              {slides.map((slide, i) => (
-                <button
-                  key={slide.id}
-                  aria-label={"Show " + slide.title}
-                  aria-pressed={i === active}
-                  onClick={() => set(i)}
-                >
-                  {i === active && (
-                    <b
-                      key={active}
-                      style={{
-                        animationDuration: s.seconds + "s",
-                        animationPlayState: playing ? "running" : "paused",
-                      }}
-                    />
-                  )}
-                </button>
-              ))}
-            </div>
-            {pad(n)}
-            <button
-              aria-label="Previous slide"
-              onClick={() => set((active + n - 1) % n)}
-            >
-              <ArrowLeft />
-            </button>
-            <button
-              aria-label="Next slide"
-              onClick={() => set((active + 1) % n)}
-            >
-              <ArrowRight />
-            </button>
-          </div>
-        )}
-      </section>
+      <Hero
+        obscured={obscured}
+        slides={custom.length ? custom : works.slice(0, 4)}
+        settings={s}
+      />
       <section id="portfolio" className="blockpad">
         <small>01 / Portfolio</small>
-        <h2>
-          Selected <em>Works</em>
-        </h2>
+        <div className="section-title">
+          <h2>
+            Selected <em>Works</em>
+          </h2>
+          <Link className="line" to="/gallery">
+            View All Works <ArrowUpRight />
+          </Link>
+        </div>
         <div className="selected">
-          {(featured.length ? featured : works).slice(0, 8).map((w) => (
-            <Tile w={w} key={w.id} />
+          {picks.map((w) => (
+            <Tile w={w} key={w.id} sequence={picks.map((x) => x.id)} />
           ))}
         </div>
-        <Link className="line" to="/gallery">
-          View All Works <ArrowUpRight />
-        </Link>
       </section>
       {collections.length > 0 && <Directory home />}
     </>
@@ -366,8 +284,12 @@ function Tile({ w, sequence }: { w: Work; sequence?: string[] }) {
         if (e.pointerType === "mouse" && !reduce) setPeek(true);
       }}
       onPointerLeave={() => setPeek(false)}
-      initial={{ opacity: 0 }}
-      whileInView={{ opacity: 1 }}
+      initial={reduce ? false : { opacity: 0, y: 14 }}
+      transition={{
+        duration: 0.4,
+        layout: { type: "spring", stiffness: 230, damping: 31 },
+      }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "100px" }}
     >
       <Link to={"/work/" + w.slug} state={{ background: loc, sequence }}>
@@ -398,75 +320,6 @@ function Tile({ w, sequence }: { w: Work; sequence?: string[] }) {
     </motion.article>
   );
 }
-function Directory({ home = false }: { home?: boolean }) {
-  const { collections, works } = usePublic(),
-    drag = useRef([0, 0]),
-    [progress, set] = useState(0);
-  return (
-    <section className={home ? "blockpad" : "page"}>
-      <small>
-        {home ? "02 / Collections" : "Curated series"}
-        {works.some((w) => w.demo) && " · Includes samples"}
-      </small>
-      <h2>
-        The <em>Collections</em>
-      </h2>
-      <div
-        className={home ? "rail" : "directory"}
-        onMouseDown={(e) => {
-          drag.current = [e.pageX, e.currentTarget.scrollLeft];
-        }}
-        onMouseMove={(e) => {
-          if (home && e.buttons === 1)
-            e.currentTarget.scrollLeft =
-              drag.current[1] + drag.current[0] - e.pageX;
-        }}
-        onScroll={(e) => {
-          const el = e.currentTarget;
-          set(el.scrollLeft / (el.scrollWidth - el.clientWidth));
-        }}
-      >
-        {collections.map((c, i) => {
-          const items = ordered(c.ids, works);
-          return (
-            <Link
-              draggable={false}
-              onClick={(e) => {
-                if (
-                  home &&
-                  e.detail &&
-                  Math.abs(e.pageX - drag.current[0]) > 8 &&
-                  e.nativeEvent instanceof PointerEvent &&
-                  e.nativeEvent.pointerType === "mouse"
-                )
-                  e.preventDefault();
-              }}
-              key={c.id}
-              to={"/collections/" + c.id}
-            >
-              <Photo
-                photo={items[0].images[0]}
-                focus={items[0].focus}
-                alt={c.name}
-              />
-              <small>
-                {pad(i + 1)} / {items.length} Works
-              </small>
-              <h3>{c.name}</h3>
-              {c.description}
-            </Link>
-          );
-        })}
-      </div>
-      {home && (
-        <div className="meter">
-          <div style={{ width: 25 + 75 * progress + "%" }} />
-        </div>
-      )}
-      {!collections.length && <p>No published collections yet.</p>}
-    </section>
-  );
-}
 const shades = [
   "#c6977a",
   "#e4a4b7",
@@ -480,7 +333,16 @@ const shades = [
 ];
 function Gallery() {
   const saved = useSaved((s) => s.ids),
-    [onlySaved, showSaved] = useState(false);
+    [params, setParams] = useSearchParams(),
+    onlySaved = params.has("saved"),
+    [query, search] = useState("");
+  const showSaved = (v: boolean) => {
+    const values = new URLSearchParams(params);
+    if (v) values.set("saved", "1");
+    else values.delete("saved");
+    setParams(values, { replace: true, preventScrollReset: true });
+  };
+  const searchRef = useRef<HTMLInputElement>(null);
   const { slug } = useParams(),
     { works, categories, settings, collections } = usePublic(),
     collection = collections.find((c) => c.id === slug),
@@ -498,6 +360,11 @@ function Gallery() {
       (collection ? ordered(collection.ids, works) : works).filter(
         (w) =>
           (!onlySaved || saved.includes(w.id)) &&
+          (!query.trim() ||
+            [w.title, w.id, w.shape, ...w.color, ...w.style]
+              .join(" ")
+              .toLowerCase()
+              .includes(query.toLowerCase().trim())) &&
           (!cat || cat === w.category) &&
           (!style || w.style.includes(style)) &&
           (!shape || shape === w.shape) &&
@@ -507,6 +374,7 @@ function Gallery() {
     ),
     reset = () => {
       showSaved(false);
+      search("");
       choose("");
       change(["", "", ""]);
     };
@@ -529,11 +397,33 @@ function Gallery() {
           </>
         ) : (
           <>
-            Nails Made <em>by Piya</em>
+            {settings.heading} <em>{settings.name}</em>
           </>
         )}
       </h2>
       <div className="bar">
+        <div className="archive-search">
+          <Search />
+          <input
+            aria-label="Search nail designs"
+            ref={searchRef}
+            type="search"
+            placeholder="Search by name, style or shade"
+            value={query}
+            onChange={(e) => search(e.target.value)}
+          />
+          {query && (
+            <button
+              onClick={() => {
+                search("");
+                searchRef.current?.focus();
+              }}
+              aria-label="Clear search"
+            >
+              <X />
+            </button>
+          )}
+        </div>
         <div className="cats">
           {[
             { id: "", name: "All Works" },
@@ -541,6 +431,7 @@ function Gallery() {
           ].map((c) => (
             <button
               key={c.id}
+              aria-pressed={cat === c.id}
               className={cat === c.id ? "active" : ""}
               onClick={() => choose(c.id)}
             >
@@ -550,21 +441,31 @@ function Gallery() {
         </div>
         <div className="row">
           <button onClick={() => toggle(true)}>
-            <SlidersHorizontal /> Filters {filters.filter(Boolean).length || ""}
+            <SlidersHorizontal /> Filters
+            {filters.some(Boolean) && (
+              <span className="filter-count">
+                {filters.filter(Boolean).length}
+              </span>
+            )}
           </button>
-          <select
-            aria-label="Sort"
-            value={sort}
-            onChange={(e) => sortBy(e.target.value)}
-          >
-            {sorts.map((s) => (
-              <option key={s}>{s}</option>
-            ))}
-          </select>
+          <div className="sort">
+            <ChevronDown />
+            <select
+              aria-label="Sort"
+              value={sort}
+              onChange={(e) => sortBy(e.target.value)}
+            >
+              {sorts.map((s) => (
+                <option key={s}>{s}</option>
+              ))}
+            </select>
+          </div>
           {[LayoutDashboard, Grid2x2, Columns2].map((Icon, i) => (
             <button
               key={i}
               aria-label={layouts[i]}
+              aria-pressed={layout === layouts[i]}
+              title={layouts[i]}
               className={layout === layouts[i] ? "active" : ""}
               onClick={() => {
                 display(layouts[i]);
@@ -605,21 +506,26 @@ function Gallery() {
         </button>
       </div>
       {(cat || filters.some(Boolean)) && (
-        <button className="clear" onClick={reset}>
-          {filters.filter(Boolean).join(" · ")} Clear all <X />
-        </button>
+        <div className="clear">
+          <span>{filters.filter(Boolean).join(" \u00b7 ")}</span>
+          <button onClick={reset}>
+            Reset filters <X />
+          </button>
+        </div>
       )}
       {show && (
         <Modal close={() => toggle(false)} kind="sheet">
           <button aria-label="Close" onClick={() => toggle(false)}>
             <X />
           </button>
+          <h3>Filter designs</h3>
           {[styles, shapes, colors].map((group, i) => (
             <fieldset key={i}>
               <legend>{["Style", "Shape", "Color"][i]}</legend>
               {group.map((v) => (
                 <button
                   key={v}
+                  aria-pressed={filters[i] === v}
                   className={filters[i] === v ? "active" : ""}
                   onClick={() =>
                     change(

@@ -10,6 +10,14 @@ import {
   Navigate,
 } from "react-router-dom";
 import {
+  House,
+  Images,
+  Tags,
+  BookOpen,
+  Palette,
+  Ellipsis,
+  ExternalLink,
+  LogOut,
   Menu,
   Plus,
   GripVertical,
@@ -65,12 +73,17 @@ const links = [
   "Appearance",
 ];
 function Login() {
+  const cover = useData().works.find((w) => w.status === "Published")
+    ?.images[0];
   const [show, toggle] = useState(false),
     [busy, set] = useState(false),
     [error, fail] = useState(""),
     go = useNavigate();
   return (
     <div className="login">
+      <div className="login-art">
+        {cover && <Photo photo={cover} alt="" full />}
+      </div>
       <form
         onSubmit={(e) => {
           e.preventDefault();
@@ -121,22 +134,29 @@ export default function Admin() {
   if (!import.meta.env.DEV) return <p>Development access is disabled.</p>;
   if (loc.pathname === "/admin/login") return <Login />;
   if (!user.demo) return <Navigate to="/admin/login" replace />;
-  const nav = links.map((name, i) => (
-    <NavLink
-      key={i}
-      end
-      onClick={() => toggle(false)}
-      to={"/admin" + (i ? "/" + name.toLowerCase() : "")}
-    >
-      {i === 2 && <Plus />}
-      {name}
-    </NavLink>
-  ));
+  const icons = [House, Images, Plus, Tags, BookOpen, Palette];
+  const nav = links.map((name, i) => {
+    const Icon = icons[i];
+    return (
+      <NavLink
+        key={i}
+        end
+        onClick={() => toggle(false)}
+        to={"/admin" + (i ? "/" + name.toLowerCase() : "")}
+      >
+        <Icon />
+        {name}
+      </NavLink>
+    );
+  });
   const extras = (
     <>
-      <Link to="/">Preview Website</Link>
+      <Link to="/">
+        <ExternalLink />
+        Preview Website
+      </Link>
       <Link to="/admin/login" onClick={() => sessionStorage.removeItem("demo")}>
-        Sign Out
+        <LogOut /> Sign Out
       </Link>
     </>
   );
@@ -159,7 +179,10 @@ export default function Admin() {
         {nav[1]}
         {nav[2]}
         {nav[4]}
-        <button onClick={() => toggle(true)}>More</button>
+        <button onClick={() => toggle(true)}>
+          <Ellipsis />
+          More
+        </button>
       </div>
       {more && (
         <Modal kind="sheet" close={() => toggle(false)}>
@@ -593,6 +616,13 @@ function Editor() {
       <small>01 / Photographs · {w.id}</small>
       <label
         className="drop"
+        tabIndex={0}
+        onKeyDown={(e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            e.currentTarget.querySelector("input")?.click();
+          }
+        }}
         onDragOver={(e) => e.preventDefault()}
         onDrop={(e) => {
           e.preventDefault();
@@ -947,34 +977,28 @@ function Appearance() {
       <h3>
         {s.heading} {s.name}
       </h3>
-      {(
-        [
-          "heading",
-          "subtitle",
-          "name",
-          "seconds",
-          "spacing",
-        ] as const
-      ).map((k, i) => (
-        <label key={k}>
-          {
-            [
-              "Homepage heading",
-              "Homepage subtitle",
-              "Display name",
-              "Slide duration (seconds)",
-              "Gallery gap (px)",
-            ][i]
-          }
-          <input
-            type={i > 2 ? "number" : "text"}
-            value={s[k]}
-            onChange={(e) =>
-              set({ ...s, [k]: i > 2 ? +e.target.value : e.target.value })
+      {(["heading", "subtitle", "name", "seconds", "spacing"] as const).map(
+        (k, i) => (
+          <label key={k}>
+            {
+              [
+                "Homepage heading",
+                "Homepage subtitle",
+                "Display name",
+                "Slide duration (seconds)",
+                "Gallery gap (px)",
+              ][i]
             }
-          />
-        </label>
-      ))}
+            <input
+              type={i > 2 ? "number" : "text"}
+              value={s[k]}
+              onChange={(e) =>
+                set({ ...s, [k]: i > 2 ? +e.target.value : e.target.value })
+              }
+            />
+          </label>
+        ),
+      )}
       <Select
         label="Default layout"
         values={layouts}
@@ -1042,7 +1066,10 @@ function Appearance() {
           done={async () => {
             const keep = data.works
               .filter((w) => !w.demo)
-              .map((w) => ({ ...w, images: w.images.filter((p) => !p.full.startsWith("/demo/")) }));
+              .map((w) => ({
+                ...w,
+                images: w.images.filter((p) => !p.full.startsWith("/demo/")),
+              }));
             if (
               await commit({
                 works: keep,
